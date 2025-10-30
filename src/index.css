@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-dark-red: #2d1414;
+  --color-primary-deep-red: #1a0a0a;
+  --color-primary-bright-red: #4a0404;
+  --color-accent-gold: #facc15;
+  --color-accent-yellow: #fde047;
+  --color-text-muted: rgba(255, 255, 255, 0.6);
+  --color-card-bg: rgba(255, 255, 255, 0.05);
+  --color-border-faint: rgba(255, 255, 255, 0.1);
+
+  @keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
+
+  --animate-blob: blob 7s infinite;
+}
